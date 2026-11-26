@@ -1,0 +1,6 @@
+{
+  "name": "Xamidaxon — 26.11.1984 Tug'ilgan Kun Sovg'asi",
+  "description": "Onajonimiz Xamidaxonning 26.11.1984 yil tug'ilgan kuniga bag'ishlangan 3D sahna, maxsus video, ovozli tabrik va oila shajarasi sayti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
